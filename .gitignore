@@ -1,0 +1,9 @@
+# Texts from the source datasets must not be published
+raw/*
+!raw/.gitkeep
+work/
+hreml_kaggle_data.zip
+hreml_kaggle_results*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+# Versions used for the scores and the TF-IDF classifiers (Python 3.13).
+# The notebook ran on Kaggle with torch 2.11.0, transformers 5.20.2 and scikit-learn 1.6.1.
+torch==2.12.1
+transformers==5.27.1
+scikit-learn==1.10.0
+xgboost==3.5.0
+nltk==3.10.4
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1

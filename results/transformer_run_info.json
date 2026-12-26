@@ -1,0 +1,244 @@
+{
+ "quick_test": false,
+ "models": [
+  "bert-base-uncased",
+  "roberta-base"
+ ],
+ "labels": [
+  "paper",
+  "balanced"
+ ],
+ "epochs": 3,
+ "batch": 32,
+ "lr": 2e-05,
+ "max_len": 64,
+ "seed": 42,
+ "folds": 5,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "sklearn": "1.6.1",
+ "hours": 2.86,
+ "log": [
+  {
+   "labels": "paper",
+   "model": "bert-base-uncased",
+   "fold": 0,
+   "train_loss": [
+    0.4341,
+    0.2613,
+    0.1677
+   ],
+   "seconds": 492
+  },
+  {
+   "labels": "paper",
+   "model": "bert-base-uncased",
+   "fold": 1,
+   "train_loss": [
+    0.447,
+    0.2574,
+    0.1642
+   ],
+   "seconds": 486
+  },
+  {
+   "labels": "paper",
+   "model": "bert-base-uncased",
+   "fold": 2,
+   "train_loss": [
+    0.4491,
+    0.2589,
+    0.1683
+   ],
+   "seconds": 487
+  },
+  {
+   "labels": "paper",
+   "model": "bert-base-uncased",
+   "fold": 3,
+   "train_loss": [
+    0.442,
+    0.2622,
+    0.1667
+   ],
+   "seconds": 488
+  },
+  {
+   "labels": "paper",
+   "model": "bert-base-uncased",
+   "fold": 4,
+   "train_loss": [
+    0.4565,
+    0.2631,
+    0.1704
+   ],
+   "seconds": 487
+  },
+  {
+   "labels": "paper",
+   "model": "roberta-base",
+   "fold": 0,
+   "train_loss": [
+    0.451,
+    0.2973,
+    0.2289
+   ],
+   "seconds": 525
+  },
+  {
+   "labels": "paper",
+   "model": "roberta-base",
+   "fold": 1,
+   "train_loss": [
+    0.4528,
+    0.2942,
+    0.2251
+   ],
+   "seconds": 521
+  },
+  {
+   "labels": "paper",
+   "model": "roberta-base",
+   "fold": 2,
+   "train_loss": [
+    0.4511,
+    0.2987,
+    0.2275
+   ],
+   "seconds": 520
+  },
+  {
+   "labels": "paper",
+   "model": "roberta-base",
+   "fold": 3,
+   "train_loss": [
+    0.4509,
+    0.2964,
+    0.2262
+   ],
+   "seconds": 520
+  },
+  {
+   "labels": "paper",
+   "model": "roberta-base",
+   "fold": 4,
+   "train_loss": [
+    0.4478,
+    0.2991,
+    0.2271
+   ],
+   "seconds": 520
+  },
+  {
+   "labels": "balanced",
+   "model": "bert-base-uncased",
+   "fold": 0,
+   "train_loss": [
+    0.7398,
+    0.4947,
+    0.3567
+   ],
+   "seconds": 486
+  },
+  {
+   "labels": "balanced",
+   "model": "bert-base-uncased",
+   "fold": 1,
+   "train_loss": [
+    0.7414,
+    0.5123,
+    0.3809
+   ],
+   "seconds": 485
+  },
+  {
+   "labels": "balanced",
+   "model": "bert-base-uncased",
+   "fold": 2,
+   "train_loss": [
+    0.7376,
+    0.5098,
+    0.3775
+   ],
+   "seconds": 485
+  },
+  {
+   "labels": "balanced",
+   "model": "bert-base-uncased",
+   "fold": 3,
+   "train_loss": [
+    0.7407,
+    0.4975,
+    0.3626
+   ],
+   "seconds": 486
+  },
+  {
+   "labels": "balanced",
+   "model": "bert-base-uncased",
+   "fold": 4,
+   "train_loss": [
+    0.7479,
+    0.5046,
+    0.3668
+   ],
+   "seconds": 487
+  },
+  {
+   "labels": "balanced",
+   "model": "roberta-base",
+   "fold": 0,
+   "train_loss": [
+    0.7517,
+    0.5514,
+    0.4465
+   ],
+   "seconds": 521
+  },
+  {
+   "labels": "balanced",
+   "model": "roberta-base",
+   "fold": 1,
+   "train_loss": [
+    0.7504,
+    0.5468,
+    0.4412
+   ],
+   "seconds": 525
+  },
+  {
+   "labels": "balanced",
+   "model": "roberta-base",
+   "fold": 2,
+   "train_loss": [
+    0.7517,
+    0.5501,
+    0.4461
+   ],
+   "seconds": 525
+  },
+  {
+   "labels": "balanced",
+   "model": "roberta-base",
+   "fold": 3,
+   "train_loss": [
+    0.7516,
+    0.5476,
+    0.4425
+   ],
+   "seconds": 527
+  },
+  {
+   "labels": "balanced",
+   "model": "roberta-base",
+   "fold": 4,
+   "train_loss": [
+    0.7535,
+    0.5492,
+    0.4431
+   ],
+   "seconds": 528
+  }
+ ]
+}
